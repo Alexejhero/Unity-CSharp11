@@ -1,3 +1,7 @@
+## Archive notice
+
+This repo is no longer maintained, and with Unity releasing CoreCLR soon, we won't be needing this anymore.
+
 ## Unity C#11
 Unity package based on [Unity Roslyn Updater](https://github.com/DaZombieKiller/UnityRoslynUpdater) to enable using C#11 features (**including [file-scoped namespaces](#file-scoped-namespaces)**) in Unity 2022.
 
